@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <link rel="stylesheet" href="css/reset.css" />
+    <link rel="stylesheet" href="css/hero.css" />
+    <link rel="stylesheet" href="css/scsection.css" />
+    <link rel="stylesheet" href="css/thsection.css" />
+    <link rel="stylesheet" href="css/fosection.css" />
+    <link
+      href="https://cdn.jsdelivr.net/npm/remixicon@4.5.0/fonts/remixicon.css"
+      rel="stylesheet"
+    />
+    <script type="module" src="js/index.js" defer></script>
+  </head>
+  <body id="body">
+    <!-- 로딩화면 -->
+    <div id="loading" class="loading">
+      <h3 class="loadingtext">Loading...</h3>
+    </div>
+    <div id="loadingbg" class="loadingbg"></div>
+    <section id="hero" class="hero">
+      <!-- 뒷배경 -->
+      <div class="background"><img src="images/background.jpg" alt="" /></div>
+
+      <!-- 히어로(첫화면) -->
+      <button id="burger" class="burger"><i class="ri-menu-line"></i></button>
+      <picture class="heroleftimg"
+        ><img src="images/heroleftimg.avif" alt=""
+      /></picture>
+      <div id="hiddenbox" class="hero__hiddenbox">
+        <button id="x" class="x">
+          <i class="ri-close-large-line"></i>
+        </button>
+        <div class="hero__hiddenbox__box">
+          <button class="hero__hiddenbox__box__info">클라이밍이란?</button>
+          <button class="hero__hiddenbox__box__info">
+            우리나라 클라이밍 선수들
+          </button>
+          <button class="hero__hiddenbox__box__info">
+            클라이밍 기초 강의 유튜브
+          </button>
+          <button class="hero__hiddenbox__box__info">Instagram</button>
+        </div>
+      </div>
+      <div class="hero__bigbox">
+        <div class="hero__bigbox__img">
+          <img src="images/KakaoTalk_20250925_180726465.png" alt="" />
+        </div>
+        <div class="hero__bigbox__title">
+          <h1>WCT Climbing <br />JMT Place</h1>
+        </div>
+      </div>
+    </section>
+    <section id="scsection" class="scsection">
+      <picture class="scsection__rightpicture"
+        ><img src="images/scsectionrightimg.jpg" alt=""
+      /></picture>
+      <div class="scsection__box">
+        <div class="scsection__box__box">
+          <h6 id="scsectionH6" class="scsection__box__box__h6">Concept</h6>
+          <p id="scsectionP" class="scsection__box__box__p">
+            하루하루 같은 일상을 반복하는 여러분의 하루하루가 지루하진
+            않으신가요?<br />클라이밍으로 도파민 터지는 하루를 경험해보세요!<br />
+            WCT Climbing JMT Place는 제 경험을 바탕으로 쉽고 재미있는<br />
+            암장을 소개 해드리는 사이트 입니다.<br />
+            운동과 동시에 행복을 안겨주는 클라이밍 같이 해보시지 않으시겠어요?
+          </p>
+        </div>
+      </div>
+    </section>
+    <section id="thsection" class="thsection">
+      <div id="thsectionLeft" class="thsection__leftimg">
+        <img id="thsectionLeftImg" src="images/peakerslogo.png" alt="" />
+      </div>
+      <div id="thsectionRight" class="thsection__rightimgs">
+        <h5 id="thsectionH5" class="thsection__rightimg__h5">
+          JMT Climbing Place List
+        </h5>
+        <div class="thsection__rightimg">
+          <img class="thsection__rightimg__img" src="js/peakers.jpg" />
+          <img class="thsection__rightimg__img" src="images/allez.jpg" />
+          <img class="thsection__rightimg__img" src="images/seoulforest.png" />
+          <img class="thsection__rightimg__img" src="images/theclimb.jpg" />
+          <img class="thsection__rightimg__img" src="images/offthewall.png" />
+          <img class="thsection__rightimg__img" src="images/climbingpark.png" />
+          <img
+            class="thsection__rightimg__img"
+            src="images/theclimbyangjae.jpg"
+          />
+          <img class="thsection__rightimg__img" src="images/catchstone.jpg" />
+          <img class="thsection__rightimg__img" src="images/sonsangwon.png" />
+        </div>
+      </div>
+    </section>
+    <section id="fosection" class="fosection">
+      <div class="fosection__frontbox">
+        <div class="fosection__frontbox__upbox">
+          <h3>Shop</h3>
+          <p>언제나 무료배송 편리한 온라인 샵을 이용해주세요.</p>
+          <button>온라인 샵</button>
+        </div>
+        <div class="fosection__frontbox__downbox">
+          <h6>클밍꿀잼</h6>
+          <p>주소: 미정</p>
+          <p>영업일: 휴일 외 정상영업</p>
+          <p>영업시간: 9시~21시</p>
+        </div>
+      </div>
+      <div class="fosection__background">
+        <img src="images/photo-1516372048654-2e06f99e1382.avif" alt="" />
+      </div>
+    </section>
+  </body>
+</html>
